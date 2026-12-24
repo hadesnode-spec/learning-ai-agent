@@ -9,4 +9,5 @@ Following Krish Naik's Complete Agentic AI Course, coding along and committing d
 - Groq + Google Gemini (free tiers)
 
 ## Progress
-- Day 1: setup + LangChain basics
+- Day 1 (25 Dec 2026): repo + workspace setup, starting LangChain basics
+
